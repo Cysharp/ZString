@@ -204,5 +204,18 @@ namespace ZStringTests
         {
             Test("\u30cf\u30fc\u30c8: {0}, \u5bb6\u65cf: {1}(\u7d75\u6587\u5b57)", "\u2764", "\uD83D\uDC69\u200D\uD83D\uDC69\u200D\uD83D\uDC67\u200D\uD83D\uDC67");
         }
+
+        [Fact]
+        public void IndexOutOfRange()
+        {
+            Action format = () => ZString.Format("{0}{2}", 1, 2);
+            format.Should().Throw<FormatException>();
+
+            Action prepareUtf16 = () => ZString.PrepareUtf16<int, int>("{0}{2}").Format(1, 2);
+            prepareUtf16.Should().Throw<FormatException>();
+
+            Action prepareUtf8 = () => ZString.PrepareUtf8<int, int>("{0}{2}").Format(1, 2);
+            prepareUtf8.Should().Throw<FormatException>();
+        }
     }
 }
