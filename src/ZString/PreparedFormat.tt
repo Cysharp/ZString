@@ -82,6 +82,7 @@ namespace Cysharp.Text
                         }
 <# } // for(j) #>
                     default:
+                        ExceptionUtil.ThrowFormatException();
                         break;
                 }
             }

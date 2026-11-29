@@ -64,6 +64,7 @@ namespace Cysharp.Text
                             break;
                         }
                     default:
+                        ExceptionUtil.ThrowFormatException();
                         break;
                 }
             }
@@ -134,6 +135,7 @@ namespace Cysharp.Text
                             break;
                         }
                     default:
+                        ExceptionUtil.ThrowFormatException();
                         break;
                 }
             }
@@ -209,6 +211,7 @@ namespace Cysharp.Text
                             break;
                         }
                     default:
+                        ExceptionUtil.ThrowFormatException();
                         break;
                 }
             }
@@ -289,6 +292,7 @@ namespace Cysharp.Text
                             break;
                         }
                     default:
+                        ExceptionUtil.ThrowFormatException();
                         break;
                 }
             }
@@ -374,6 +378,7 @@ namespace Cysharp.Text
                             break;
                         }
                     default:
+                        ExceptionUtil.ThrowFormatException();
                         break;
                 }
             }
@@ -464,6 +469,7 @@ namespace Cysharp.Text
                             break;
                         }
                     default:
+                        ExceptionUtil.ThrowFormatException();
                         break;
                 }
             }
@@ -559,6 +565,7 @@ namespace Cysharp.Text
                             break;
                         }
                     default:
+                        ExceptionUtil.ThrowFormatException();
                         break;
                 }
             }
@@ -659,6 +666,7 @@ namespace Cysharp.Text
                             break;
                         }
                     default:
+                        ExceptionUtil.ThrowFormatException();
                         break;
                 }
             }
@@ -764,6 +772,7 @@ namespace Cysharp.Text
                             break;
                         }
                     default:
+                        ExceptionUtil.ThrowFormatException();
                         break;
                 }
             }
@@ -874,6 +883,7 @@ namespace Cysharp.Text
                             break;
                         }
                     default:
+                        ExceptionUtil.ThrowFormatException();
                         break;
                 }
             }
@@ -989,6 +999,7 @@ namespace Cysharp.Text
                             break;
                         }
                     default:
+                        ExceptionUtil.ThrowFormatException();
                         break;
                 }
             }
@@ -1109,6 +1120,7 @@ namespace Cysharp.Text
                             break;
                         }
                     default:
+                        ExceptionUtil.ThrowFormatException();
                         break;
                 }
             }
@@ -1234,6 +1246,7 @@ namespace Cysharp.Text
                             break;
                         }
                     default:
+                        ExceptionUtil.ThrowFormatException();
                         break;
                 }
             }
@@ -1364,6 +1377,7 @@ namespace Cysharp.Text
                             break;
                         }
                     default:
+                        ExceptionUtil.ThrowFormatException();
                         break;
                 }
             }
@@ -1499,6 +1513,7 @@ namespace Cysharp.Text
                             break;
                         }
                     default:
+                        ExceptionUtil.ThrowFormatException();
                         break;
                 }
             }
@@ -1639,6 +1654,7 @@ namespace Cysharp.Text
                             break;
                         }
                     default:
+                        ExceptionUtil.ThrowFormatException();
                         break;
                 }
             }
@@ -1705,6 +1721,7 @@ namespace Cysharp.Text
                             break;
                         }
                     default:
+                        ExceptionUtil.ThrowFormatException();
                         break;
                 }
             }
@@ -1776,6 +1793,7 @@ namespace Cysharp.Text
                             break;
                         }
                     default:
+                        ExceptionUtil.ThrowFormatException();
                         break;
                 }
             }
@@ -1852,6 +1870,7 @@ namespace Cysharp.Text
                             break;
                         }
                     default:
+                        ExceptionUtil.ThrowFormatException();
                         break;
                 }
             }
@@ -1933,6 +1952,7 @@ namespace Cysharp.Text
                             break;
                         }
                     default:
+                        ExceptionUtil.ThrowFormatException();
                         break;
                 }
             }
@@ -2019,6 +2039,7 @@ namespace Cysharp.Text
                             break;
                         }
                     default:
+                        ExceptionUtil.ThrowFormatException();
                         break;
                 }
             }
@@ -2110,6 +2131,7 @@ namespace Cysharp.Text
                             break;
                         }
                     default:
+                        ExceptionUtil.ThrowFormatException();
                         break;
                 }
             }
@@ -2206,6 +2228,7 @@ namespace Cysharp.Text
                             break;
                         }
                     default:
+                        ExceptionUtil.ThrowFormatException();
                         break;
                 }
             }
@@ -2307,6 +2330,7 @@ namespace Cysharp.Text
                             break;
                         }
                     default:
+                        ExceptionUtil.ThrowFormatException();
                         break;
                 }
             }
@@ -2413,6 +2437,7 @@ namespace Cysharp.Text
                             break;
                         }
                     default:
+                        ExceptionUtil.ThrowFormatException();
                         break;
                 }
             }
@@ -2524,6 +2549,7 @@ namespace Cysharp.Text
                             break;
                         }
                     default:
+                        ExceptionUtil.ThrowFormatException();
                         break;
                 }
             }
@@ -2640,6 +2666,7 @@ namespace Cysharp.Text
                             break;
                         }
                     default:
+                        ExceptionUtil.ThrowFormatException();
                         break;
                 }
             }
@@ -2761,6 +2788,7 @@ namespace Cysharp.Text
                             break;
                         }
                     default:
+                        ExceptionUtil.ThrowFormatException();
                         break;
                 }
             }
@@ -2887,6 +2915,7 @@ namespace Cysharp.Text
                             break;
                         }
                     default:
+                        ExceptionUtil.ThrowFormatException();
                         break;
                 }
             }
@@ -3018,6 +3047,7 @@ namespace Cysharp.Text
                             break;
                         }
                     default:
+                        ExceptionUtil.ThrowFormatException();
                         break;
                 }
             }
@@ -3154,6 +3184,7 @@ namespace Cysharp.Text
                             break;
                         }
                     default:
+                        ExceptionUtil.ThrowFormatException();
                         break;
                 }
             }
@@ -3295,6 +3326,7 @@ namespace Cysharp.Text
                             break;
                         }
                     default:
+                        ExceptionUtil.ThrowFormatException();
                         break;
                 }
             }
